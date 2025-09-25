@@ -1,0 +1,16 @@
+// This is the beginning of a TypeScript configuration file (tsconfig.json).
+// It is used to specify compiler options and project settings for TypeScript.
+// The configuration may need to include "types": ["node"] or "typeRoots" to resolve Node.js type definitions if you encounter issues with missing type definitions for 'node'.
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "ES2020",
+    "outDir": "out",
+    "lib": ["ES2020", "DOM"],
+    "sourceMap": true,
+    "rootDir": "src",
+    "strict": true,
+    "types": ["node"]
+  },
+  "exclude": ["node_modules", ".vscode-test", "OuputWebFolderPath"]
+}

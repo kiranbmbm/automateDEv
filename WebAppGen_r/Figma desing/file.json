@@ -1,0 +1,28 @@
+Figma Design Overview: Dalali Shop Web Application
+
+Pages:
+1. Login Page
+   - Fields: Email, Password
+   - Buttons: Login, Register
+   - Error messages for invalid credentials
+
+2. Dashboard (Role-based)
+   - Admin: View Clients, View Owners, Add/Edit/Delete
+   - Owner: View own profile and linked clients
+   - Client: View own profile
+
+3. Client Management
+   - Table view with search and pagination
+   - Add/Edit form with fields: Name, Contact, Address, ID Proof
+   - Delete confirmation modal
+
+4. Owner Management
+   - Table view with search and pagination
+   - Add/Edit form with fields: Name, Shop Name, Contact, Address, ID Proof
+   - Delete confirmation modal
+
+Design Notes:
+- Use clean UI with sidebar navigation
+- Color scheme: Blue and white with accent highlights
+- Responsive layout for desktop and mobile
+- Icons for edit/delete actions

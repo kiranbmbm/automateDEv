@@ -1,0 +1,72 @@
+{
+  "name": "web-app-generator",
+  "displayName": "Web App Generator",
+  "description": "VS Code extension for generating web applications from Jira descriptions, acceptance criteria, and Figma designs",
+  "version": "0.0.1",
+  "publisher": "kiranbmbm",
+  "private": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiranbmbm/automateDEv.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages",
+    "Snippets"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "web-app-generator.uploadFiles",
+        "title": "Upload Files for Web App Generation",
+        "category": "Web App Generator"
+      },
+      {
+        "command": "web-app-generator.checkHealth",
+        "title": "Check Environment Health",
+        "category": "Web App Generator"
+      },
+      {
+        "command": "web-app-generator.analyzeApp",
+        "title": "Analyze Application",
+        "category": "Web App Generator"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "web-app-generator.uploadFiles",
+          "group": "webAppGen@1",
+          "when": "resourceExtname =~ /(txt|md|json)/"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "dependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "fs-extra": "^11.3.2",
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^18.x.x",
+    "@types/node-fetch": "^2.6.4",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "eslint": "^8.48.0",
+    "typescript": "^5.2.2"
+  }
+}

@@ -1,0 +1,31 @@
+Project: Dalali Shop Web Application
+Epic: CRUD Operations for Clients and Owners
+
+Story 1: Create Client Management Module
+Description:
+As an admin, I want to create, view, update, and delete client records so that I can manage client data efficiently.
+
+Tasks:
+- Design client form (Name, Contact, Address, ID Proof)
+- Implement API endpoints for CRUD
+- Integrate frontend with backend
+- Add validation and error handling
+
+Story 2: Create Owner Management Module
+Description:
+As an admin, I want to create, view, update, and delete owner records so that I can manage owner data efficiently.
+
+Tasks:
+- Design owner form (Name, Shop Name, Contact, Address, ID Proof)
+- Implement API endpoints for CRUD
+- Integrate frontend with backend
+- Add validation and error handling
+
+Story 3: Authentication & Role Management
+Description:
+As a user, I want to log in securely and access features based on my role (Admin, Owner, Client).
+
+Tasks:
+- Design login and registration pages
+- Implement JWT-based authentication
+- Role-based access control

@@ -1,0 +1,21 @@
+Feature: Client CRUD Operations
+- Admin can add a new client with all required fields
+- Admin can view a list of clients with pagination
+- Admin can edit client details
+- Admin can delete a client with confirmation
+- Validation errors are shown clearly
+- All actions are logged for audit
+
+Feature: Owner CRUD Operations
+- Admin can add a new owner with all required fields
+- Admin can view a list of owners with pagination
+- Admin can edit owner details
+- Admin can delete an owner with confirmation
+- Validation errors are shown clearly
+- All actions are logged for audit
+
+Feature: Authentication
+- Users can register and log in
+- Only Admin can access CRUD features
+- Owners and Clients can view their own profiles
+- Unauthorized access is blocked
